@@ -2,7 +2,7 @@
 
 What changed and what was fixed in each Lightlap release. Newest first. Dates are App Store release dates.
 
-## 1.0.1 (DRAFT, not released; planned for December 15, 2026)
+## 1.0.1 (December 3, 2026)
 
 ### Added
 
@@ -20,6 +20,6 @@ What changed and what was fixed in each Lightlap release. Newest first. Dates ar
 
 - Unchanged. Your Appearance choice stays on your iPhone, and no data leaves the device.
 
-## 1.0 (planned for December 1, 2026)
+## 1.0 (November 30, 2026)
 
 First release. See [features in 1.0](features/1.0.md).
